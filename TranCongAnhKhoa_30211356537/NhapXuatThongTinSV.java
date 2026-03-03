@@ -23,4 +23,6 @@ public class NhapXuatThongTinSV {
         System.out.println("Ngay sinh: "+day);
         System.out.println("GPA: "+gpa);
     }
-}
+} 
+// jhkashjdhjgasdhjgas
+
